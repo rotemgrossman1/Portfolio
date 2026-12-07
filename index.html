@@ -1,262 +1,328 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link rel="stylesheet" href="style.css">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rotem Grossman · Backend & AI Engineer</title>
+  <meta name="description" content="Rotem Grossman: software developer building AI agents, full-stack products and ML on biological data. B.Sc. Computer Science & Biology.">
+  <meta name="theme-color" content="#0b1412">
+  <meta property="og:title" content="Rotem Grossman · Backend & AI Engineer">
+  <meta property="og:description" content="AI agents, full-stack products and ML on biological data.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rotemgrossman1.github.io/Portfolio/">
+  <meta property="og:image" content="https://rotemgrossman1.github.io/Portfolio/assets/og.png">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <div class ="site-container" id="home">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top wrap">
+    <a class="mark" href="#">Rotem Grossman<span>.</span></a>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-cv" href="assets/Rotem-Grossman-CV.pdf" download>CV ↓</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero wrap">
+      <div class="hero-text">
+        <p class="status"><span class="dot"></span>Open to Backend, Full-Stack &amp; AI Engineering roles</p>
+        <h1>Rotem<br>Grossman</h1>
+        <p class="role">Backend &amp; AI Engineer <span>·</span> CS + Biology</p>
+        <p class="intro">I build AI agents that do real work, full-stack products people can use, and machine-learning models I can defend. Right now I'm building an autonomous appraisal agent at ShumaCare.</p>
+        <div class="actions">
+          <a class="btn primary" href="mailto:rotem.grossman@gmail.com">Email me</a>
+          <a class="btn" href="https://github.com/rotemgrossman1" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/rotem-grossman99" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn ghost" href="assets/Rotem-Grossman-CV.pdf" download>Download CV</a>
+        </div>
+      </div>
+
+      <nav class="helix" aria-label="Featured projects">
+        <svg viewBox="0 0 420 560" aria-hidden="true" preserveAspectRatio="xMidYMid meet">
+<path class="strand a" d="M233.4 10.0 L242.6 14.0 L251.5 18.0 L260.2 22.0 L268.6 26.0 L276.7 30.0 L284.3 34.0 L291.5 38.0 L298.1 42.0 L304.2 46.0 L309.8 50.0 L314.7 54.0 L319.0 58.0 L322.6 62.0 L325.5 66.0 L327.7 70.0 L329.2 74.0 L329.9 78.0 L329.9 82.0 L329.2 86.0 L327.7 90.0 L325.5 94.0 L322.6 98.0 L319.0 102.0 L314.7 106.0 L309.8 110.0 L304.2 114.0 L298.1 118.0 L291.5 122.0 L284.3 126.0 L276.7 130.0 L268.6 134.0 L260.2 138.0 L251.5 142.0 L242.6 146.0 L233.4 150.0 L224.1 154.0 L214.7 158.0 L205.3 162.0 L195.9 166.0 L186.6 170.0 L177.4 174.0 L168.5 178.0 L159.8 182.0 L151.4 186.0 L143.3 190.0 L135.7 194.0 L128.5 198.0 L121.9 202.0 L115.8 206.0 L110.2 210.0 L105.3 214.0 L101.0 218.0 L97.4 222.0 L94.5 226.0 L92.3 230.0 L90.8 234.0 L90.1 238.0 L90.1 242.0 L90.8 246.0 L92.3 250.0 L94.5 254.0 L97.4 258.0 L101.0 262.0 L105.3 266.0 L110.2 270.0 L115.8 274.0 L121.9 278.0 L128.5 282.0 L135.7 286.0 L143.3 290.0 L151.4 294.0 L159.8 298.0 L168.5 302.0 L177.4 306.0 L186.6 310.0 L195.9 314.0 L205.3 318.0 L214.7 322.0 L224.1 326.0 L233.4 330.0 L242.6 334.0 L251.5 338.0 L260.2 342.0 L268.6 346.0 L276.7 350.0 L284.3 354.0 L291.5 358.0 L298.1 362.0 L304.2 366.0 L309.8 370.0 L314.7 374.0 L319.0 378.0 L322.6 382.0 L325.5 386.0 L327.7 390.0 L329.2 394.0 L329.9 398.0 L329.9 402.0 L329.2 406.0 L327.7 410.0 L325.5 414.0 L322.6 418.0 L319.0 422.0 L314.7 426.0 L309.8 430.0 L304.2 434.0 L298.1 438.0 L291.5 442.0 L284.3 446.0 L276.7 450.0 L268.6 454.0 L260.2 458.0 L251.5 462.0 L242.6 466.0 L233.4 470.0 L224.1 474.0 L214.7 478.0 L205.3 482.0 L195.9 486.0 L186.6 490.0 L177.4 494.0 L168.5 498.0 L159.8 502.0 L151.4 506.0 L143.3 510.0 L135.7 514.0 L128.5 518.0 L121.9 522.0 L115.8 526.0 L110.2 530.0 L105.3 534.0 L101.0 538.0 L97.4 542.0 L94.5 546.0 L92.3 550.0"/>
+<path class="strand b" d="M186.6 10.0 L177.4 14.0 L168.5 18.0 L159.8 22.0 L151.4 26.0 L143.3 30.0 L135.7 34.0 L128.5 38.0 L121.9 42.0 L115.8 46.0 L110.2 50.0 L105.3 54.0 L101.0 58.0 L97.4 62.0 L94.5 66.0 L92.3 70.0 L90.8 74.0 L90.1 78.0 L90.1 82.0 L90.8 86.0 L92.3 90.0 L94.5 94.0 L97.4 98.0 L101.0 102.0 L105.3 106.0 L110.2 110.0 L115.8 114.0 L121.9 118.0 L128.5 122.0 L135.7 126.0 L143.3 130.0 L151.4 134.0 L159.8 138.0 L168.5 142.0 L177.4 146.0 L186.6 150.0 L195.9 154.0 L205.3 158.0 L214.7 162.0 L224.1 166.0 L233.4 170.0 L242.6 174.0 L251.5 178.0 L260.2 182.0 L268.6 186.0 L276.7 190.0 L284.3 194.0 L291.5 198.0 L298.1 202.0 L304.2 206.0 L309.8 210.0 L314.7 214.0 L319.0 218.0 L322.6 222.0 L325.5 226.0 L327.7 230.0 L329.2 234.0 L329.9 238.0 L329.9 242.0 L329.2 246.0 L327.7 250.0 L325.5 254.0 L322.6 258.0 L319.0 262.0 L314.7 266.0 L309.8 270.0 L304.2 274.0 L298.1 278.0 L291.5 282.0 L284.3 286.0 L276.7 290.0 L268.6 294.0 L260.2 298.0 L251.5 302.0 L242.6 306.0 L233.4 310.0 L224.1 314.0 L214.7 318.0 L205.3 322.0 L195.9 326.0 L186.6 330.0 L177.4 334.0 L168.5 338.0 L159.8 342.0 L151.4 346.0 L143.3 350.0 L135.7 354.0 L128.5 358.0 L121.9 362.0 L115.8 366.0 L110.2 370.0 L105.3 374.0 L101.0 378.0 L97.4 382.0 L94.5 386.0 L92.3 390.0 L90.8 394.0 L90.1 398.0 L90.1 402.0 L90.8 406.0 L92.3 410.0 L94.5 414.0 L97.4 418.0 L101.0 422.0 L105.3 426.0 L110.2 430.0 L115.8 434.0 L121.9 438.0 L128.5 442.0 L135.7 446.0 L143.3 450.0 L151.4 454.0 L159.8 458.0 L168.5 462.0 L177.4 466.0 L186.6 470.0 L195.9 474.0 L205.3 478.0 L214.7 482.0 L224.1 486.0 L233.4 490.0 L242.6 494.0 L251.5 498.0 L260.2 502.0 L268.6 506.0 L276.7 510.0 L284.3 514.0 L291.5 518.0 L298.1 522.0 L304.2 526.0 L309.8 530.0 L314.7 534.0 L319.0 538.0 L322.6 542.0 L325.5 546.0 L327.7 550.0"/>
+<g class="rungs"><line x1="268.6" y1="26" x2="151.4" y2="26" style="--i:0"/><line x1="307.1" y1="48" x2="112.9" y2="48" style="--i:1"/><line x1="327.7" y1="70" x2="92.3" y2="70" style="--i:2"/><line x1="326.7" y1="92" x2="93.3" y2="92" style="--i:3"/><line x1="304.2" y1="114" x2="115.8" y2="114" style="--i:4"/><line x1="264.5" y1="136" x2="155.5" y2="136" style="--i:5"/><line x1="214.7" y1="158" x2="205.3" y2="158" style="--i:6"/><line x1="164.1" y1="180" x2="255.9" y2="180" style="--i:7"/><line x1="121.9" y1="202" x2="298.1" y2="202" style="--i:8"/><line x1="95.9" y1="224" x2="324.1" y2="224" style="--i:9"/><line x1="90.8" y1="246" x2="329.2" y2="246" style="--i:10"/><line x1="107.7" y1="268" x2="312.3" y2="268" style="--i:11"/><line x1="143.3" y1="290" x2="276.7" y2="290" style="--i:12"/><line x1="191.2" y1="312" x2="228.8" y2="312" style="--i:13"/><line x1="242.6" y1="334" x2="177.4" y2="334" style="--i:14"/><line x1="287.9" y1="356" x2="132.1" y2="356" style="--i:15"/><line x1="319.0" y1="378" x2="101.0" y2="378" style="--i:16"/><line x1="330.0" y1="400" x2="90.0" y2="400" style="--i:17"/><line x1="319.0" y1="422" x2="101.0" y2="422" style="--i:18"/><line x1="287.9" y1="444" x2="132.1" y2="444" style="--i:19"/><line x1="242.6" y1="466" x2="177.4" y2="466" style="--i:20"/><line x1="191.2" y1="488" x2="228.8" y2="488" style="--i:21"/><line x1="143.3" y1="510" x2="276.7" y2="510" style="--i:22"/><line x1="107.7" y1="532" x2="312.3" y2="532" style="--i:23"/></g>
+        </svg>
+        <a class="stop s1" href="#shumacare" style="--c: var(--shuma)">
+          <span class="pin"></span><strong>ShumaCare</strong><small>Autonomous appraisal agent</small>
+        </a>
+        <a class="stop s2" href="#tutornow" style="--c: var(--tutor)">
+          <span class="pin"></span><strong>TutorNow</strong><small>A tutor on screen in 60 s</small>
+        </a>
+        <a class="stop s3" href="#crispr" style="--c: var(--crispr)">
+          <span class="pin"></span><strong>CRISPR ML</strong><small>Finding the data leak</small>
+        </a>
+      </nav>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about wrap" id="about">
+      <h2>About me</h2>
+      <div class="about-body">
+        <img class="portrait" src="assets/rotem.jpg" alt="Rotem Grossman" width="360" height="360" loading="lazy">
+        <div>
+          <p>I studied <strong>Computer Science and Biology at Bar-Ilan University</strong> and finished with high honors, while serving more than <strong>250 days of combat reserve duty</strong>. I scored 100 in Algorithms and in Python.</p>
+          <p>Biology taught me to doubt a result until I understand it. In my final project that habit turned into a finding: a published CRISPR model looked great because of <strong>data leakage</strong>, and I rebuilt the evaluation so it measured something real.</p>
+          <p>Today I'm a <strong>Backend &amp; AI Engineer at ShumaCare</strong>, building an agent that drafts real-estate appraisals. I work closely with AI coding agents (Claude Code, MCP, context engineering), and I own the parts that matter: the contracts, the architecture and the review.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="projects wrap" id="projects">
+      <h2>Projects</h2>
+
+      <!-- ShumaCare -->
+      <article class="project" id="shumacare" style="--accent: var(--shuma)">
         <header>
-            <div class = "stickyTop"> 
-                <div class = "my-name">
-                    
-                    <h2>Rotem Grossman</h2>
-                </div>
-                <button class = "hamburger" aria-label="menue">
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                </button>
-                <div class="dropdowns">
-                    <a href="#home" class="dropdown">Home</a>
-                    <a href="#about" class="dropdown">About</a>
-                    <a href="#projects" class="dropdown">Projects</a>
-                    <!-- <a href="#contact" class="dropdown">Contact</a> -->
-                </div>
-            </div>
+          <p class="org">ShumaCare · Backend &amp; AI Engineer</p>
+          <h3>The appraisal agent</h3>
+          <p class="tagline">From a property address to a structured appraisal draft, with an agent doing the legwork.</p>
         </header>
-        <main>
-            <div class = "profile">
-                <div class="colInfo-left col-sm-12 col-lg-7">
-                    <h2>Full-Stack Developer</h2>
-                    <div class = "profile-info">
-                        Software Developer
-                        with hands-on academic experience in
-                        full-stack and ML
-                        projects.
-                        Proficient in C++, Python, Java, SQL, and modern LLM development tools.
-                        Exeptional student
-                        with high grades in
-                        Algorithms and Python (100)
-                        , GPA 85, B.Sc. Computer Science & Biology.
-                        Adaptable fast-learner
-                        , maintained academic excellence while managing 250+ days of active combat reserve service.
-                    </div>
-                    <a href="#contact" class="contact-me-btn">Contact Me</a>
-                </div>
-                <div class = "colInfo-center col-sm-12 col-lg-5">
-                    <div class="avatar">
-                        <img src="picture.jpg" class="profile-pic" alt="Profile">
-                    </div>
-                    
-                </div>
+
+        <div class="stage stage-shuma">
+          <div class="win trace">
+            <div class="win-bar"><i></i><i></i><i></i><span>agent run · appraisal #A-2187</span></div>
+            <ol class="steps">
+              <li class="done"><b>intake</b><span>parse request · property, purpose, date</span></li>
+              <li class="done"><b>tool</b><code>get_land_registry(parcel)</code></li>
+              <li class="done"><b>tool</b><code>query_reference_rates(area, type)</code></li>
+              <li class="done"><b>skill</b><span>comparables · adjust for size &amp; floor</span></li>
+              <li class="run"><b>draft</b><span>writing structured report…</span></li>
+            </ol>
+          </div>
+          <div class="win schema">
+            <div class="win-bar"><i></i><i></i><i></i><span>tools.json</span></div>
+<pre><code>{
+  <k>"name"</k>: <s>"query_reference_rates"</s>,
+  <k>"input_schema"</k>: {
+    <k>"area"</k>: { <k>"type"</k>: <s>"string"</s> },
+    <k>"asset_type"</k>: { <k>"enum"</k>: [<s>"apt"</s>, <s>"land"</s>] }
+  }
+}</code></pre>
+          </div>
+          <div class="report">
+            <p class="r-title">Appraisal draft</p>
+            <div class="r-line w90"></div><div class="r-line w70"></div>
+            <div class="r-grid"><span>Value</span><b>₪ 2,340,000</b><span>Comparables</span><b>6</b></div>
+            <div class="r-line w80"></div><div class="r-line w50"></div>
+          </div>
+          <div class="badge"><b>80–90%</b><span>less manual drafting</span></div>
+          <button class="play" type="button" data-video="assets/shumacare-demo.mp4" hidden>▶ Watch the 2-min demo</button>
+        </div>
+
+        <div class="project-body">
+          <div>
+            <p>An autonomous AI agent that takes an appraiser from intake to a structured report draft: it parses the case, calls tools for registry data and reference rates, and writes the documentation.</p>
+            <p class="private">Private repository · company project</p>
+          </div>
+          <div>
+            <ul>
+              <li>Designed the tool-use pipelines and function-calling schemas the agent relies on to parse appraisal data and query reference rates.</li>
+              <li>Built modular agent skills and multi-turn context management, so the agent stays on track across a long appraisal.</li>
+              <li>Cut manual report drafting by <strong>80–90%</strong>.</li>
+            </ul>
+            <p class="chips"><span>Python</span><span>LLM tool use</span><span>Function calling</span><span>AI agents</span><span>Context engineering</span><span>Claude</span></p>
+          </div>
+        </div>
+      </article>
+
+      <!-- TutorNow -->
+      <article class="project" id="tutornow" style="--accent: var(--tutor)">
+        <header>
+          <p class="org">Team of 2 · built with AI coding agents</p>
+          <h3>TutorNow</h3>
+          <p class="tagline">Stuck on a question? A tutor is on screen in about 60 seconds.</p>
+        </header>
+
+        <div class="stage stage-tutor">
+          <figure class="browser">
+            <div class="win-bar light"><i></i><i></i><i></i><span>totur-now-client-vnxx.vercel.app</span></div>
+            <img src="assets/tutornow.jpg" alt="TutorNow home page: Stuck on a question right now? A tutor is on screen in 60 seconds." loading="lazy" width="1600" height="1000">
+          </figure>
+          <div class="phone">
+            <div class="ph-notch"></div>
+            <p class="ph-q">📷 Question 4b · Calculus</p>
+            <p class="ph-h">Tutors online now</p>
+            <div class="tutor-row"><span class="av">D</span><div><b>Dana</b><small>★ 4.9 · ₪3/min</small></div><em>Call</em></div>
+            <div class="tutor-row"><span class="av">Y</span><div><b>Yossi</b><small>★ 4.8 · ₪2.5/min</small></div><em>Call</em></div>
+            <div class="ph-call">In call · <b>04:12</b></div>
+          </div>
+          <div class="flow">
+            <span>Humans write the contracts</span><i>→</i><span>Agents implement</span><i>→</i><span>Humans review</span>
+          </div>
+        </div>
+
+        <div class="project-body">
+          <div>
+            <p>A per-question tutoring marketplace: a student photographs the exercise, picks a ranked tutor who is online right now, and pays only for the minutes they use.</p>
+            <p class="links">
+              <a class="btn primary small" href="https://totur-now-client-vnxx.vercel.app" target="_blank" rel="noopener">Live demo</a>
+              <a class="btn small" href="https://github.com/Eliya-shlomo/Totur_Now" target="_blank" rel="noopener">View the code</a>
+            </p>
+          </div>
+          <div>
+            <ul>
+              <li>Full-stack monorepo: a React client, an Express server and a shared package of contracts that both sides import.</li>
+              <li>PostgreSQL with Prisma migrations, run locally in Docker.</li>
+              <li>An AI-agent workflow: we wrote the contracts, agents implemented against them, and we reviewed every PR. Top contributor (116 commits).</li>
+            </ul>
+            <p class="chips"><span>React</span><span>Vite</span><span>Mantine</span><span>Node.js</span><span>Express</span><span>PostgreSQL</span><span>Prisma</span><span>Docker</span><span>AI agents</span></p>
+          </div>
+        </div>
+      </article>
+
+      <!-- CRISPR -->
+      <article class="project" id="crispr" style="--accent: var(--crispr)">
+        <header>
+          <p class="org">Computational Biology final project · Bar-Ilan</p>
+          <h3>CRISPR off-target prediction</h3>
+          <p class="tagline">The published score looked great. It was leaking.</p>
+        </header>
+
+        <div class="stage stage-crispr">
+          <div class="card metric">
+            <p class="label">Random split</p>
+            <p class="big strike"><span>0.93</span><small>AUROC</small></p>
+            <p class="note">Same guide RNA in train and test, so the model memorises guides.</p>
+          </div>
+          <div class="card split">
+            <p class="label">Guide-based split</p>
+            <div class="guides">
+              <span class="tr">gRNA 1</span><span class="tr">gRNA 2</span><span class="tr">gRNA 3</span>
+              <span class="te">gRNA 4</span><span class="te">gRNA 5</span>
             </div>
-            <div id="about" class="personal">
-                <div class = "colInfo-left col-sm-12 col-lg-8">
-                    <h2>About Me</h2>
-                    <div class = "profile-info">
-                        I am a software developer and bioinformatician driven by a passion for solving
-                        complex technical challenges and building impactful, full-stack applications.
-                        Leveraging a unique background that blends computer science, computational biology,
-                        and battle-tested leadership experience, I excel at taking projects from conceptual 
-                        design to robust execution. I thrive in dynamic, fast-paced environments where I can
-                        combine technical precision with a collaborative, mission-driven mindset.
-                    </div>
-                </div>
-                <div class = "colInfo-center col-sm-12 col-lg-4">
-                    <h3 class="skills-title">Skills</h3>
-                    <div class="skills">
-                        <div class ="skill-container">
-                            <div class ="skill">
-                                JavaScript
-                            </div>
-                            <div class = "mastering-container">
-                                <div class ="mastering1"></div>
-                            </div>  
-                        </div>
-                        <div class ="skill-container">
-                            <div class ="skill">
-                                Python
-                            </div>
-                            <div class = "mastering-container">
-                                <div class ="mastering2"></div>
-                            </div>  
-                        </div>
-                        <div class ="skill-container">
-                            <div class ="skill">
-                                C++
-                            </div>
-                            <div class = "mastering-container">
-                                <div class ="mastering3"></div>
-                            </div>  
-                        </div>
-                    </div>
-                </div>
+            <p class="legend"><i class="tr"></i>train <i class="te"></i>test · never seen</p>
+          </div>
+          <div class="card metric good">
+            <p class="label">Honest evaluation</p>
+            <p class="big">0.80<small>AUPRC</small></p>
+            <p class="note">Measured per mismatch group on unseen guides.</p>
+          </div>
+          <div class="win seq">
+            <div class="win-bar"><i></i><i></i><i></i><span>off-target alignment</span></div>
+<pre><code>guide   G A C G C A T A A A G A T G A G A C G C <b>NGG</b>
+site    G A C <m>T</m> C A T A A A G A <m>C</m> G A G A C G C <b>AGG</b>
+        ・・・<m>✕</m>・・・・・・・・<m>✕</m>・・・・・・・   mismatches: 2</code></pre>
+          </div>
+        </div>
+
+        <div class="project-body">
+          <div>
+            <p>We reproduced the CHANGE-seq off-target study and found that its headline score was inflated by data leakage. Then we rebuilt the evaluation so the model is tested on guide RNAs it has never seen.</p>
+            <p class="links"><a class="btn primary small" href="https://github.com/rotemgrossman1/FinalProjectML" target="_blank" rel="noopener">View the code</a></p>
+          </div>
+          <div>
+            <ul>
+              <li>Uncovered data leakage that inflated the original AUROC to 0.93.</li>
+              <li>Implemented guide-based splitting (leave-one-out and 50/50 guide splits) so results hold on unseen guide RNAs.</li>
+              <li>Logistic regression and XGBoost with engineered biological features (GC content, location, mismatch distance), reaching <strong>0.80 AUPRC</strong>.</li>
+            </ul>
+            <p class="chips"><span>Python</span><span>XGBoost</span><span>Logistic regression</span><span>scikit-learn</span><span>pandas</span><span>NumPy</span><span>h5py</span><span>Bioinformatics</span></p>
+          </div>
+        </div>
+      </article>
+
+      <!-- More projects -->
+      <h3 class="more-title">More projects</h3>
+      <div class="more">
+        <article class="mini" style="--accent: var(--qjump)">
+          <div class="mini-stage q-stage">
+            <div class="appt"><small>Wants earlier</small><b>Dr. Lee · Oct 24</b></div>
+            <div class="swap">⇅</div>
+            <div class="appt"><small>Wants later</small><b>Dr. Lee · Oct 9</b></div>
+            <p class="matched">Matched anonymously ✓</p>
+          </div>
+          <p class="org">Team project · top contributor</p>
+          <h4>Qjump</h4>
+          <p>Patients who want an earlier appointment are matched anonymously with patients who want a later one, so both of them get the slot they need.</p>
+          <ul>
+            <li>Precede and postpone requests with date-window validation.</li>
+            <li>Auth, protected routes and data on Supabase; state in MobX stores.</li>
+          </ul>
+          <p class="chips"><span>React 19</span><span>MobX</span><span>Mantine</span><span>Supabase</span></p>
+          <p class="links">
+            <a class="btn small" href="https://hagai-ha.github.io/qjump/" target="_blank" rel="noopener">Live demo</a>
+            <a class="btn small" href="https://github.com/Hagai-Ha/qjump" target="_blank" rel="noopener">Code</a>
+          </p>
+        </article>
+
+        <article class="mini" style="--accent: var(--netflex)">
+          <div class="mini-stage n-stage">
+            <div class="win term">
+              <div class="win-bar"><i></i><i></i><i></i><span>recommend_server · C++</span></div>
+<pre><code><p>$</p> ./server 5555
+<p>&gt;</p> GET 42 107
+<g>recommend(user 42, movie 107):</g>
+  204  311  97  158  66</code></pre>
             </div>
-            <div id="projects" class="projects">
-                <h2 class = "projects-title">
-                    My Projects
-                </h2>
-                <div class = "projects-row">
-                    <div class = "project-container col-sm-12 col-lg-6">
-                        <div class = "img-container">
-                            <img src="netflix.jpg">
-                        </div>
-                        <div class="bottom-proj">
-                            <h4 class = "project-title">Netflix</h4>
-                            <div class = "project-info">
-                                Designed and implemented end-to-end production-ready full-stack system Project 
-                                included architecture planning, API design and authentication handling.
-                            </div>
-                            <a href="https://github.com/avishay089/netflex.git" target="_blank" class="project-btn">
-                                View Project
-                            </a>
-                        </div>
-                    </div>
-                    
-                
-                
-                    <div class = "project-container col-sm-12 col-lg-6">
-                        <div class = "img-container">
-                            <img src="crisper.jpg">
-                        </div>
-                        <div class="bottom-proj">
-                            <h4 class = "project-title">Crispr Cas</h4>
-                            <div class = "project-info">
-                                Reproduced CHANGE-seq research, uncovering data leakage that inflated original
-                                AUROC scores to 0.93. Implemented "Guide-Based" data splitting to ensure model robustness and validity on unseen guide RNAs.
-                            </div>
-                            <a href="https://github.com/rotemgrossman1/FinalProjectML.git" target="_blank" class="project-btn">
-                                View Project
-                            </a>
-                        </div>
-                            
-                    </div>
-                     <div class = "project-container col-sm-12 col-lg-6">
-                        <div class = "img-container">
-                            <img src="Qjump.jpg">
-                        </div>
-                        <div class="bottom-proj">
-                            <h4 class = "project-title">Qjump</h4>
-                            <div class = "project-info">
-                                Developed a full-stack web application for managing and health department queue management. 
-                                Implemented user authentication, workout logging, and performance analytics.
-                            </div>
-                            <a href="https://github.com/Hagai-Ha/qjump.git" target="_blank" class="project-btn">
-                                View Project
-                            </a>
-                            <a href="https://hagai-ha.github.io/qjump/" target="_blank" class="project-btn">
-                                View Demo
-                            </a>
-                        </div>
-                            
-                    </div>
-                     <div class = "project-container col-sm-12 col-lg-6">
-                        <div class = "img-container">
-                            <img src="tutorNow.jpg">
-                        </div>
-                        <div class="bottom-proj">
-                            <h4 class = "project-title">Tutor Now</h4>
-                            <div class = "project-info">
-                                Developed a full-stack web application for live short term tutoring sessions. 
-                                Implemented user authentication, session logging, and performance analytics.
-                            </div>
-                            <a href="https://github.com/Eliya-shlomo/Totur_Now" target="_blank" class="project-btn">
-                                View Project
-                            </a>
-                            <a href="https://totur-now-client-vnxx.vercel.app/" target="_blank" class="project-btn">
-                                View Demo
-                            </a>
-                        </div>
-                            
-                    </div>
-                
-                </div>
-            </div>
-            <!-- <div id="contact" class="get-in-touch">
-                <div class ="fillout-title">
-                    <h2>Get In Touch</h2>
-                </div>
-                <div class = "fillout">
-                    <div class = "colInfo-left">
+          </div>
+          <p class="org">Advanced Programming final project · team of 3</p>
+          <h4>Netflex</h4>
+          <p>A streaming platform with a React front end, a Node.js API and a separate C++ recommendation server. My part was the backend and the recommendation algorithm.</p>
+          <ul>
+            <li>C++ recommendation engine on Linux that suggests movies from the user's watch history and other users' lists.</li>
+            <li>RESTful API with MongoDB, MVC architecture and JWT authentication.</li>
+          </ul>
+          <p class="chips"><span>C++</span><span>Node.js</span><span>MongoDB</span><span>JWT</span><span>React</span><span>Docker</span><span>Linux</span></p>
+          <p class="links"><a class="btn small" href="https://github.com/avishay089/netflex" target="_blank" rel="noopener">Code</a></p>
+        </article>
+      </div>
+    </section>
 
-                        <form class="contact-form">
-                            <div class="form-group">
-                                <label for="name">Name</label>
-                                <input type="text" id="name" name="name">
-                            </div>
+    <!-- SKILLS -->
+    <section class="skills wrap" id="skills">
+      <h2>Skills</h2>
+      <dl class="skill-grid">
+        <div><dt>Languages</dt><dd>C++, C, Python, Java, JavaScript, SQL</dd></div>
+        <div><dt>Backend</dt><dd>Node.js, Express, REST APIs, JWT, MongoDB, PostgreSQL, Prisma, Supabase</dd></div>
+        <div><dt>Frontend</dt><dd>React, Vite, MobX, Mantine, HTML, CSS</dd></div>
+        <div><dt>AI &amp; agents</dt><dd>LLM tool use, function calling, agent skills, RAG, MCP, context engineering, Claude Code, Cursor, Copilot</dd></div>
+        <div><dt>ML &amp; biology</dt><dd>XGBoost, scikit-learn, pandas, feature engineering, leakage-safe evaluation, CRISPR data</dd></div>
+        <div><dt>Tools</dt><dd>Linux (Ubuntu), Git, Docker, Bash, Jira</dd></div>
+      </dl>
+    </section>
 
-                            <div class="form-group">
-                                <label for="email">Email</label>
-                                <input type="email" id="email" name="email">
-                            </div>
+    <!-- EDUCATION -->
+    <section class="edu wrap">
+      <h2>Education</h2>
+      <div class="edu-grid">
+        <div><p class="yr">2022 – 2025</p><h4>B.Sc. Computer Science &amp; Biology</h4><p>Bar-Ilan University · High honors · GPA 85 · 100 in Algorithms and Python</p></div>
+        <div><p class="yr">2026</p><h4>Full-Stack Bootcamp (MERN)</h4><p>Elevation · TechTroop · AI-assisted development, RAG, MCP and AI agents</p></div>
+      </div>
+    </section>
 
-                            <div class="form-group">
-                                <label for="message">Message</label>
-                                <textarea id="message" name="message" rows="6"></textarea>
-                            </div>
+    <!-- CONTACT -->
+    <section class="contact wrap" id="contact">
+      <h2>Let's build something</h2>
+      <p class="muted">Open to Backend, Full-Stack and AI Engineering roles. English: fluent · Hebrew: native.</p>
+      <a class="email" href="mailto:rotem.grossman@gmail.com">rotem.grossman@gmail.com</a>
+      <p class="contact-links">
+        <a href="tel:+972503047722">050-304-7722</a>
+        <a href="https://wa.me/972503047722" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://www.linkedin.com/in/rotem-grossman99" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/rotemgrossman1" target="_blank" rel="noopener">GitHub</a>
+        <a href="assets/Rotem-Grossman-CV.pdf" download>CV</a>
+      </p>
+    </section>
+  </main>
 
-                            <button type="button" class="submit-btn">Send Message</button>
-                        </form>
-                    </div>
-                    <div class="colInfo-center">
-                        <h2 class="contact-title">Contact Information</h2>
-                        <div class="contact-container">
-                            <div class="contact-line">
-                                <a href="mailto:rotem.grossman@gmail.com" class="contact-link">
-                                    <span class="contact-emoji">✉️</span>
-                                    <span class="contact-detail">rotem.grossman@gmail.com</span>
-                                </a>
-                            </div>
+  <footer class="foot wrap">© 2026 Rotem Grossman</footer>
 
-                            <div class="contact-line">
-                                <a href="tel:0503047722" class="contact-link">
-                                    <span class="contact-emoji">📞</span>
-                                    <span class="contact-detail">050-304-7722</span>
-                                </a>
-                            </div>
+  <dialog class="video-modal" aria-label="ShumaCare demo video">
+    <button class="close" type="button" aria-label="Close">✕</button>
+    <video controls playsinline preload="none"></video>
+  </dialog>
 
-                            <div class="contact-bottom-line">
-                                <a href="https://github.com" target="_blank" class="blue-circle" aria-label="GitHub">
-                                    <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor">
-                                        <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.1.39-1.99 1.03-2.69-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.7 1.03 1.6 1.03 2.69 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
-                                    </svg>
-                                </a>
-
-                                <a href="https://www.linkedin.com/in/rotem-grossman99" target="_blank" class="blue-circle" aria-label="LinkedIn">
-                                    <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor">
-                                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
-                                    </svg>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div> -->
-        </main>
-        <footer>
-
-            2026 Rotem Grossman. All rights reserved.
-        </footer>
-        <script>
-            const hamburger = document.querySelector('.hamburger');
-            const dropdowns = document.querySelector('.dropdowns');
-
-            hamburger.addEventListener('click', () => {
-                hamburger.classList.toggle('open');
-                dropdowns.classList.toggle('open');
-            });
-
-            document.querySelectorAll('.dropdown').forEach(link => {
-                link.addEventListener('click', () => {
-                    hamburger.classList.remove('open');
-                    dropdowns.classList.remove('open');
-                });
-            });
-        </script>
-    </body>
-</div>
+  <script src="main.js" defer></script>
+</body>
 </html>
